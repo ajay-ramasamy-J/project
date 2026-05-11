@@ -36,10 +36,9 @@ training_recovery_log.txt
 *.swp
 *~
 
-# Exclude large model checkpoint files (keep only best.pt and last.pt)
-**/epoch*.pt
-!**/best.pt
-!**/last.pt
+# Exclude all large model files (>100MB for GitHub)
+**/weights/*.pt
+**/*.pt
 
 # Exclude intermediate training images (keep only first 3 batches)
 **/train_batch[3-9]*.jpg
