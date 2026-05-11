@@ -1,0 +1,60 @@
+# Datasets (NEVER push)
+dataset/
+*.cache
+
+# Environment and dependencies
+env/
+venv/
+.env/
+*.egg
+*.whl
+
+# Large cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE and system files
+.vscode/
+.idea/
+.vscode-server/
+.cursor-server/
+.windsurf-server/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Logs
+training_master_log.txt
+training_recovery_log.txt
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Exclude large model checkpoint files (keep only best.pt and last.pt)
+**/epoch*.pt
+!**/best.pt
+!**/last.pt
+
+# Exclude intermediate training images (keep only first 3 batches)
+**/train_batch[3-9]*.jpg
+**/train_batch[1-9][0-9]*.jpg
+**/train_batch[1-9][0-9][0-9]*.jpg
+**/train_batch[1-9][0-9][0-9][0-9]*.jpg
+**/train_batch[1-9][0-9][0-9][0-9][0-9]*.jpg
+
+# Keep essential demo files:
+# - best.pt and last.pt (trained models)
+# - results.csv (metrics)
+# - results.png (training curves)
+# - confusion_matrix*.png (performance visualization)
+# - Box*.png (performance curves)
+# - args.yaml (training config)
+# - labels.jpg (dataset visualization)
+# - train_batch0-2.jpg (sample training images)
+# - val_batch*.jpg (validation predictions)
